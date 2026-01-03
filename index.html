@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flowstack Studio — From chaos to clean systems</title>
+
+  <style>
+    :root {
+      --bg-main: #0b1220;
+      --bg-card: #111a2e;
+      --border: #1e2a44;
+      --blue: #3b82f6;
+      --blue-hover: #2563eb;
+      --text-main: #ffffff;
+      --text-muted: #b6c2e1;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: linear-gradient(180deg, #0b1220, #060b16);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    p {
+      color: var(--text-muted);
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .logo {
+      width: 90px;
+      height: 90px;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 0 20px rgba(59,130,246,0.4));
+    }
+
+    .slogan {
+      font-size: 1.15rem;
+      color: #93c5fd;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 36px;
+      background: linear-gradient(135deg, var(--blue), #60a5fa);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      transition: all 0.25s ease;
+      box-shadow: 0 10px 30px rgba(59,130,246,0.35);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, var(--blue-hover), var(--blue));
+      box-shadow: 0 14px 40px rgba(59,130,246,0.5);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--bg-card), #0d1628);
+      padding: 32px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+
+    footer {
+      padding: 40px;
+      text-align: center;
+      color: #7c8bbf;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(59,130,246,0.15);
+      color: #93c5fd;
+      font-size: 0.85rem;
+      margin-bottom: 18px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="center">
+  <img src="logo.png" alt="Flowstack Studio Logo" class="logo" />
+  <span class="badge">MVPs • Dashboards • Internal Tools</span>
+  <h1 style="font-size:3rem;">Flowstack Studio</h1>
+  <div class="slogan">From chaos to clean systems.</div>
+  <p style="font-size:1.25rem; max-width:720px; margin:auto;">
+    We turn messy ideas and chaotic operations into clean, working MVPs and internal systems — fast.
+  </p>
+  <br/><br/>
+  <a class="btn" href="https://discord.gg/BgzGfNzB" target="_blank">
+    Join Discord & Request a Build
+  </a>
+</section>
+
+<!-- WHAT WE BUILD -->
+<section>
+  <h2 class="center">What We Build</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>MVP Applications</h3>
+      <p>
+        Turn your idea into a real, functional product you can demo, test, and iterate on — without a dev team.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Internal Tools & Dashboards</h3>
+      <p>
+        Admin panels, workflows, commission tracking, and systems that replace spreadsheets and manual work.
+      </p>
+    </div>
+    <div class="card">
+      <h3>MVP + Ops Combo</h3>
+      <p>
+        Customer-facing MVP plus backend admin tools so your business actually runs smoothly.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <h2 class="center">How It Works</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1. Request</h3>
+      <p>
+        Join our Discord and describe your idea or operational problem.
+      </p>
+    </div>
+    <div class="card">
+      <h3>2. Build</h3>
+      <p>
+        We map logic, design flows, and build your MVP or internal system fast.
+      </p>
+    </div>
+    <div class="card">
+      <h3>3. Deliver</h3>
+      <p>
+        You receive a working product ready to test, use, and scale.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <h2 class="center">Pricing</h2>
+  <div class="grid">
+    <div class="card center">
+      <h3>Simple MVP or Tool</h3>
+      <p>€1,500 – €3,000</p>
+    </div>
+    <div class="card center">
+      <h3>Complex MVP + Dashboard</h3>
+      <p>€3,500 – €6,000</p>
+    </div>
+    <div class="card center">
+      <h3>Maintenance</h3>
+      <p>Optional €100 – €300 / month</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="center">
+  <h2>Ready to Build?</h2>
+  <p>
+    Join our Discord, submit your request, and get started.
+  </p>
+  <br/>
+  <a class="btn" href="https://discord.gg/BgzGfNzB" target="_blank">
+    Join Discord Now
+  </a>
+</section>
+
+<footer>
+  © 2026 Flowstack Studio — From chaos to clean systems.
+</footer>
+
+</body>
+</html>
